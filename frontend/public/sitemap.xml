@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap for Conlive by Autostacks -->
+<!-- Company: Autostacks (autostacks.com) - AI Solutions, Best Website Development, AI Chatbot -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage - Autostacks Conlive Platform -->
+  <url>
+    <loc>https://conlive.autostacks.com/</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://conlive.autostacks.com/conlive-logo.png</image:loc>
+      <image:title>Conlive by Autostacks - AI Event Management Platform</image:title>
+      <image:caption>Autostacks presents Conlive - Best AI-powered event management solution</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- About Page -->
+  <url>
+    <loc>https://conlive.autostacks.com/about</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Services - AI Solutions, Web Development -->
+  <url>
+    <loc>https://conlive.autostacks.com/services</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Events - AI Event Management -->
+  <url>
+    <loc>https://conlive.autostacks.com/events</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Speakers -->
+  <url>
+    <loc>https://conlive.autostacks.com/speakers</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Projects - Portfolio -->
+  <url>
+    <loc>https://conlive.autostacks.com/projects</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Blog - AI, Web Development, Event Management Articles -->
+  <url>
+    <loc>https://conlive.autostacks.com/blog</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Gallery -->
+  <url>
+    <loc>https://conlive.autostacks.com/gallery</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Contact - Get in touch with Autostacks -->
+  <url>
+    <loc>https://conlive.autostacks.com/contact</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>
